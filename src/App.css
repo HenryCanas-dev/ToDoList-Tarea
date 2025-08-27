@@ -1,0 +1,185 @@
+/* Fondo y fuente */
+body {
+  background: #f9fafb;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #111827;
+}
+
+/* Contenedor principal */
+.app {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Tarjetas */
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 1.5rem;
+}
+
+/* Formulario */
+.form {
+  display: flex;
+  gap: .5rem;
+}
+
+.form input {
+  flex: 1;
+  padding: .6rem .8rem;
+  border: 1px solid #d1d5db;
+  border-radius: .5rem;
+  font-size: 1rem;
+}
+
+.form input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.3);
+}
+
+.form button {
+  background: #3b82f6;
+  color: white;
+  padding: .6rem 1rem;
+  border: none;
+  border-radius: .5rem;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.form button:hover {
+  background: #2563eb;
+}
+
+/* Lista de tareas */
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .75rem 1rem;
+  margin-bottom: .6rem;
+  border-radius: .5rem;
+  background: #f3f4f6;
+  transition: background .2s ease;
+}
+
+.list li:hover {
+  background: #e5e7eb;
+}
+
+/* Texto completado */
+.list li.done span {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Checkbox y label */
+.list label {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  cursor: pointer;
+}
+
+/* Botón eliminar */
+button.danger {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color .2s;
+}
+
+button.danger:hover {
+  color: #b91c1c;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Alertas de error */
+.alert {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: .75rem 1rem;
+  border-radius: .5rem;
+  margin-bottom: 1rem;
+  font-size: .9rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: .85rem;
+  color: #6b7280;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #111827;
+    color: #f9fafb;
+  }
+
+  .card {
+    background: #1f2937;
+    color: #f9fafb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  }
+
+  .list li {
+    background: #374151;
+  }
+
+  .list li:hover {
+    background: #4b5563;
+  }
+
+  .form input {
+    background: #111827;
+    color: #f9fafb;
+    border: 1px solid #4b5563;
+  }
+
+  .form input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 2px rgba(96,165,250,0.4);
+  }
+
+  .form button {
+    background: #3b82f6;
+  }
+
+  .form button:hover {
+    background: #2563eb;
+  }
+
+  .stats {
+    color: #d1d5db;
+  }
+
+  .alert {
+    background: #7f1d1d;
+    color: #fee2e2;
+  }
+}
